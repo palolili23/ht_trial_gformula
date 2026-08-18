@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ROSE uses 1 concatenated paths.
+NOTE: DATA rstrial
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: Read 22 rows from DATALINES.
+NOTE: Wrote rstrial (22 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=rstrial
+
+NOTE: PROC CONTENTS completed: 22 observations, 29 variables
+NOTE: DATA rose.dates_sim
+
+
+NOTE: Read 22 rows from rstrial.
+NOTE: Wrote rose.dates_sim (22 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dates_sim
+
+
+NOTE: Read 22 rows from rose.dates_sim.
+NOTE: Wrote dates_sim (22 rows, 29 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=dates_sim
+
+NOTE: PROC CONTENTS completed: 22 observations, 29 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

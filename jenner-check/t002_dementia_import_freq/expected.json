@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T02:09:15Z",
+  "_captured_run_id": "r_608e7c3ebe3e48a3b9da366ab65b1d79",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rstrial (22 rows, 29 columns).",
+    "NOTE: PROC CONTENTS completed: 22 observations, 29 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
