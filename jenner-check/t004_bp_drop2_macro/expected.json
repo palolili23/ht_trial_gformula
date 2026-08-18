@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T02:09:15Z",
+  "_captured_run_id": "r_167ad900e1c74500881cdd608bd65c96",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bp_drop2_demo (8 rows, 14 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

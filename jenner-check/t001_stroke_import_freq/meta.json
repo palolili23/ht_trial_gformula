@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_stroke_import_freq",
+  "source_file": "01_sas_macro/stroke.sas",
+  "source_blob_sha": "d571ea8bf9be4e6a9606fec22829261b6febad5e",
+  "source_commit": "b1e4a6bc6b0c6570d2c5777e8302d118474e8d50",
+  "notes": "Adapted from stroke.sas lines 1-29 (import + proc contents + proc freq). Upstream PROC IMPORT reads a private V:\\ network path (Rotterdam Study cohort, privacy-restricted per README, not redistributable) -- replaced with an inline DATA step / datalines carrying a small synthetic 6-subject x up-to-4-visit panel matching the column layout the downstream %gformula() call references (stroke_plr, dead_plr, combined_plr, cens, sbp, smoke_cig2 + fixed covariates). The %include of the external gformula3.sas macro (not in this repo) was dropped."
+}

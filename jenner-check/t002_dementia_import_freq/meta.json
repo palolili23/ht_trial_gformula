@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dementia_import_freq",
+  "source_file": "01_sas_macro/dementia.sas",
+  "source_blob_sha": "603279494f4599b295583cf261e781a98a4de270",
+  "source_commit": "b1e4a6bc6b0c6570d2c5777e8302d118474e8d50",
+  "notes": "Adapted from dementia.sas lines 1-29 (import + proc contents + proc freq). Same substitution as t001 -- private V:\\ network path replaced with inline datalines, dementia_plr in place of stroke_plr per dementia.sas's own PROC FREQ. The %include of the external gformula3.sas macro (not in this repo) was dropped."
+}

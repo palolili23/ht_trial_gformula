@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bp_drop_macro",
+  "source_file": "01_sas_macro/stroke.sas",
+  "source_blob_sha": "d571ea8bf9be4e6a9606fec22829261b6febad5e",
+  "source_commit": "b1e4a6bc6b0c6570d2c5777e8302d118474e8d50",
+  "notes": "Caller for %bp_drop, defined verbatim in stroke.sas lines 33-46 (the 'drop 10%/20% of SBP if >=140' trial intervention, used by %let interv3/interv4). Exercised directly against 8 synthetic SBP records spanning both branches, since the macro is normally invoked by the external %gformula() Monte-Carlo engine (not in this repo) once per simulated person-time record. %let time = 1 stands in for the macro variable that engine sets per timepoint."
+}

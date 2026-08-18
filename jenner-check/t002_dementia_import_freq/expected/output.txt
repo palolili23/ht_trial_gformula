@@ -1,0 +1,113 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: rstrial
+Observations:  22
+Variables:     29
+
+Variables (in alphabetical order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  -----
+  1  age_0             Num      8          
+  2  age_sq            Num      8          
+  3  apoe_cat_1        Num      8          
+  4  bmi               Num      8          
+  5  cancer_v          Num      8          
+  6  cens              Num      8          
+  7  chol_cat          Num      8          
+  8  combined_plr      Num      8          
+  9  dead_plr          Num      8          
+ 10  dementia_plr      Num      8          
+ 11  dem_v             Num      8          
+ 12  diab_prev_cat_1   Num      8          
+ 13  diab_v            Num      8          
+ 14  education_1       Num      8          
+ 15  education_2       Num      8          
+ 16  education_3       Num      8          
+ 17  education_4       Num      8          
+ 18  hd_prev_cat_1     Num      8          
+ 19  hd_v              Num      8          
+ 20  ht_drug           Num      8          
+ 21  id                Num      8          
+ 22  oh_cat            Num      8          
+ 23  sbp               Num      8          
+ 24  sbp_bl            Num      8          
+ 25  sbp_cub           Num      8          
+ 26  sbp_sq            Num      8          
+ 27  sex               Num      8          
+ 28  smoke_cig2        Num      8          
+ 29  years             Num      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: dates_sim
+Observations:  22
+Variables:     29
+
+Variables (in alphabetical order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  -----
+  1  age_0             Num      8          
+  2  age_sq            Num      8          
+  3  apoe_cat_1        Num      8          
+  4  bmi               Num      8          
+  5  cancer_v          Num      8          
+  6  cens              Num      8          
+  7  chol_cat          Num      8          
+  8  combined_plr      Num      8          
+  9  dead_plr          Num      8          
+ 10  dementia_plr      Num      8          
+ 11  dem_v             Num      8          
+ 12  diab_prev_cat_1   Num      8          
+ 13  diab_v            Num      8          
+ 14  education_1       Num      8          
+ 15  education_2       Num      8          
+ 16  education_3       Num      8          
+ 17  education_4       Num      8          
+ 18  hd_prev_cat_1     Num      8          
+ 19  hd_v              Num      8          
+ 20  ht_drug           Num      8          
+ 21  id                Num      8          
+ 22  oh_cat            Num      8          
+ 23  sbp               Num      8          
+ 24  sbp_bl            Num      8          
+ 25  sbp_cub           Num      8          
+ 26  sbp_sq            Num      8          
+ 27  sex               Num      8          
+ 28  smoke_cig2        Num      8          
+ 29  years             Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+dementia_plr    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                      21     95.45           21        95.45
+1                       1      4.55           22       100.00
+
+                                      Cumulative    Cumulative
+dead_plr    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  20     90.91           20        90.91
+1                   2      9.09           22       100.00
+
+                                          Cumulative    Cumulative
+combined_plr    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                      20     90.91           20        90.91
+1                       2      9.09           22       100.00
+
+                                  Cumulative    Cumulative
+cens    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0              18     81.82           18        81.82
+1               4     18.18           22       100.00
